@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AE vistual Class — Portal de Accesos</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-logo">
+          <!-- Grid / portal icon -->
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="6" height="6" rx="1.5"/>
+            <rect x="12" y="2" width="6" height="6" rx="1.5"/>
+            <rect x="2" y="12" width="6" height="6" rx="1.5"/>
+            <rect x="12" y="12" width="6" height="6" rx="1.5"/>
+          </svg>
+        </div>
+        <div class="brand-wordmark">
+          <span class="brand-name" id="site-title">AE Virtual Class</span>
+          <span class="brand-tagline">Portal de accesos</span>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <!-- Card size switcher -->
+        <div class="size-switcher" title="Tamaño de tarjetas">
+          <button class="size-btn active" data-size="large" title="Grande">
+            <svg viewBox="0 0 14 14" fill="currentColor"><rect x="0" y="0" width="6" height="6" rx="1"/><rect x="8" y="0" width="6" height="6" rx="1"/><rect x="0" y="8" width="6" height="6" rx="1"/><rect x="8" y="8" width="6" height="6" rx="1"/></svg>
+          </button>
+          <button class="size-btn" data-size="medium" title="Mediano">
+            <svg viewBox="0 0 14 14" fill="currentColor"><rect x="0" y="0" width="4" height="4" rx=".8"/><rect x="5" y="0" width="4" height="4" rx=".8"/><rect x="10" y="0" width="4" height="4" rx=".8"/><rect x="0" y="5" width="4" height="4" rx=".8"/><rect x="5" y="5" width="4" height="4" rx=".8"/><rect x="10" y="5" width="4" height="4" rx=".8"/><rect x="0" y="10" width="4" height="4" rx=".8"/><rect x="5" y="10" width="4" height="4" rx=".8"/><rect x="10" y="10" width="4" height="4" rx=".8"/></svg>
+          </button>
+          <button class="size-btn" data-size="small" title="Compacto">
+            <svg viewBox="0 0 14 14" fill="currentColor"><rect x="0" y="0" width="3" height="3" rx=".6"/><rect x="4" y="0" width="3" height="3" rx=".6"/><rect x="8" y="0" width="3" height="3" rx=".6"/><rect x="12" y="0" width="2" height="3" rx=".6"/><rect x="0" y="4" width="3" height="3" rx=".6"/><rect x="4" y="4" width="3" height="3" rx=".6"/><rect x="8" y="4" width="3" height="3" rx=".6"/><rect x="12" y="4" width="2" height="3" rx=".6"/><rect x="0" y="8" width="3" height="3" rx=".6"/><rect x="4" y="8" width="3" height="3" rx=".6"/><rect x="8" y="8" width="3" height="3" rx=".6"/><rect x="12" y="8" width="2" height="3" rx=".6"/></svg>
+          </button>
+        </div>
+
+        <button class="btn-admin" id="btn-admin" title="Panel de administración">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          Admin
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <p class="hero-subtitle" id="site-subtitle">Tus herramientas en un solo lugar</p>
+    <div class="search-wrap">
+      <svg class="search-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input type="text" id="search-input" class="search-input" placeholder="Buscar herramienta o categoría…" autocomplete="off" />
+      <kbd class="search-kbd">ESC</kbd>
+    </div>
+    <div id="search-stats" class="search-stats hidden"></div>
+  </section>
+
+  <!-- CATEGORY NAV -->
+  <nav class="cat-nav" id="cat-nav">
+    <button class="cat-pill active" data-cat="all">Todas</button>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main class="main" id="main-content"></main>
+
+  <div id="no-results" class="no-results hidden">
+    <span class="no-results-icon">🔍</span>
+    <p>Sin resultados para "<span id="no-results-query"></span>"</p>
+    <small>Intenta con otro término o revisa el panel de administración.</small>
+  </div>
+
+  <!-- ADMIN PANEL MODAL -->
+  <div class="modal-overlay hidden" id="admin-modal">
+    <div class="modal">
+      <div class="modal-header">
+        <h2>Panel de Administración</h2>
+        <button class="modal-close" id="modal-close">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="admin-tabs">
+          <button class="admin-tab active" data-tab="add">➕ Enlace</button>
+          <button class="admin-tab" data-tab="manage">🗂 Gestionar</button>
+          <button class="admin-tab" data-tab="categories">🏷 Categorías</button>
+          <button class="admin-tab" data-tab="json">📄 JSON</button>
+        </div>
+
+        <!-- ADD / EDIT LINK -->
+        <div class="admin-panel active" id="tab-add">
+          <div class="form-grid">
+            <div class="form-group">
+              <label>Nombre *</label>
+              <input type="text" id="f-name" placeholder="Ej: Slack" />
+            </div>
+            <div class="form-group">
+              <label>URL *</label>
+              <input type="url" id="f-url" placeholder="https://..." />
+            </div>
+            <div class="form-group">
+              <label>Icono (emoji) — opcional</label>
+              <div class="icon-input-row">
+                <input type="text" id="f-icon" placeholder="😀 o vacío para favicon" maxlength="4" />
+                <div class="icon-preview-box" id="icon-preview">🔗</div>
+              </div>
+              <small class="field-hint">Si lo dejas vacío, se usará el logo del sitio web automáticamente.</small>
+            </div>
+            <div class="form-group">
+              <label>Descripción</label>
+              <input type="text" id="f-desc" placeholder="Breve descripción" />
+            </div>
+            <div class="form-group full">
+              <label>Categoría *</label>
+              <select id="f-cat"></select>
+            </div>
+          </div>
+          <p id="storage-indicator" class="storage-indicator"></p>
+          <button class="btn-primary" id="btn-add-link">Agregar enlace</button>
+          <button class="btn-secondary hidden" id="btn-cancel-edit">Cancelar edición</button>
+          <p class="form-msg" id="form-msg"></p>
+        </div>
+
+        <!-- MANAGE LINKS -->
+        <div class="admin-panel" id="tab-manage">
+          <div class="manage-filter">
+            <select id="manage-cat-filter">
+              <option value="all">Todas las categorías</option>
+            </select>
+          </div>
+          <div class="manage-list" id="manage-list"></div>
+        </div>
+
+        <!-- CATEGORIES -->
+        <div class="admin-panel" id="tab-categories">
+          <div class="form-grid cat-form-grid">
+            <div class="form-group">
+              <label>Nombre *</label>
+              <input type="text" id="cat-name" placeholder="Ej: Finanzas" />
+            </div>
+            <div class="form-group">
+              <label>Emoji</label>
+              <input type="text" id="cat-icon" placeholder="💰" maxlength="4" />
+            </div>
+            <div class="form-group">
+              <label>Color</label>
+              <input type="color" id="cat-color" value="#5b5bd6" class="color-input" />
+            </div>
+          </div>
+          <button class="btn-primary" id="btn-add-cat" style="margin-bottom:8px">Crear categoría</button>
+          <p class="form-msg" id="cat-msg"></p>
+          <hr class="divider" />
+          <p class="section-label">Categorías existentes</p>
+          <div class="manage-list" id="cat-manage-list"></div>
+        </div>
+
+        <!-- JSON EXPORT -->
+        <div class="admin-panel" id="tab-json">
+          <p class="json-info">Copia este JSON y reemplaza el contenido de <code>links.json</code> para persistir tus cambios.</p>
+          <textarea id="json-export" class="json-textarea" readonly></textarea>
+          <button class="btn-primary" id="btn-copy-json">Copiar JSON</button>
+          <button class="btn-reset" id="btn-reset-storage">🔄 Restablecer datos originales</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <span id="footer-count">Cargando…</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

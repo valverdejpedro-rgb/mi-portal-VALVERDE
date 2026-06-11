@@ -1,0 +1,174 @@
+{
+  "site": {
+    "title": "Portal de Accesos",
+    "subtitle": "Tus herramientas en un solo lugar"
+  },
+  "categories": [
+    {
+      "id": "gestiones-proximas",
+      "name": "GESTIONES PRÓXIMAS",
+      "icon": "📋",
+      "color": "#6c63ff",
+      "links": [
+        {
+          "id": 8,
+          "name": "Sistema de Registro",
+          "url": "https://script.google.com/macros/s/AKfycbz-F1QQ-JUmKmfVSZ7pNOU5gNdP0nWOS2lojErm0tfaNVJTJsb20x3hcusN0aTxdALvNQ/exec",
+          "icon": "📝",
+          "description": ""
+        },
+        {
+          "id": 9,
+          "name": "Búsqueda Registro",
+          "url": "https://script.google.com/macros/s/AKfycbyrKY4UEOo9kShP_43fXmOJ7yANz1hn3Da2wIFBkL3fnm30O-JspeUbszhJqt-J0Ep65w/exec",
+          "icon": "🔍📝",
+          "description": ""
+        },
+        {
+          "id": 16,
+          "name": "Portal Informativo",
+          "url": "https://sites.google.com/view/ae-virtual-class-portal?usp=sharing&authuser=0",
+          "icon": "🌐",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "ae-virtual-class",
+      "name": "AE VIRTUAL CLASS",
+      "icon": "🎓",
+      "color": "#5b5bd6",
+      "links": [
+        {
+          "id": 10,
+          "name": "Pendiente Inicio",
+          "url": "https://docs.google.com/spreadsheets/d/1PvMhWIBkVdknlOzwKhHiJNfvO7JTkj-mf-3uxRrZo2c/edit?gid=1101796961#gid=1101796961",
+          "icon": "📝",
+          "description": ""
+        },
+        {
+          "id": 11,
+          "name": "Lista de Espacios Disponibles",
+          "url": "https://docs.google.com/spreadsheets/d/1rN5RIhW30SNoIslrna2jH5a-2gloQ3zI_HWW7hpBuPE/edit?gid=2102003498#gid=2102003498",
+          "icon": "📝",
+          "description": ""
+        },
+        {
+          "id": 12,
+          "name": "Correo AE Virtual Class",
+          "url": "https://outlook.cloud.microsoft/mail/",
+          "icon": "",
+          "description": ""
+        },
+        {
+          "id": 13,
+          "name": "Messagebird",
+          "url": "https://inbox.messagebird.com/",
+          "icon": "",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "moodle-usuarios",
+      "name": "MOODLE USUARIOS",
+      "icon": "🎓",
+      "color": "#6c63ff",
+      "links": [
+        {
+          "id": 1,
+          "name": "Búsqueda de Usuarios",
+          "url": "https://aulavirtual.aevirtualclass.com/admin/user.php",
+          "icon": "🔍",
+          "description": ""
+        },
+        {
+          "id": 2,
+          "name": "Crear Usuario",
+          "url": "https://aulavirtual.aevirtualclass.com/user/editadvanced.php?id=-1",
+          "icon": "👤➕",
+          "description": ""
+        },
+        {
+          "id": 3,
+          "name": "Subir Usuarios Masivos",
+          "url": "https://aulavirtual.aevirtualclass.com/admin/tool/uploaduser/index.php",
+          "icon": "👥📤",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "moodle-grupos",
+      "name": "MOODLE GRUPOS",
+      "icon": "🎓",
+      "color": "#6c63ff",
+      "links": [
+        {
+          "id": 4,
+          "name": "Buscar Grupo",
+          "url": "https://aulavirtual.aevirtualclass.com/course/management.php",
+          "icon": "🔍",
+          "description": ""
+        },
+        {
+          "id": 5,
+          "name": "Crear Grupo",
+          "url": "https://aulavirtual.aevirtualclass.com/course/management.php?categoryid=198",
+          "icon": "📄➕",
+          "description": ""
+        },
+        {
+          "id": 6,
+          "name": "Subir Grupos Masivo",
+          "url": "https://aulavirtual.aevirtualclass.com/admin/tool/uploadcourse/index.php",
+          "icon": "🗂️",
+          "description": ""
+        },
+        {
+          "id": 7,
+          "name": "Crear Grpo Privado",
+          "url": "https://aulavirtual.aevirtualclass.com/course/management.php?categoryid=161",
+          "icon": "📚🔒",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "plantillas-masters",
+      "name": "PLANTILLAS MASTERS",
+      "icon": "📄👑",
+      "color": "#5b5bd6",
+      "links": [
+        {
+          "id": 14,
+          "name": "Creación de Grupos Nuevos",
+          "url": "https://docs.google.com/spreadsheets/d/17nDB4woTA8jDouPGdNtSEX7pMZRIRMT8FPDvTD8cugQ/edit?gid=87724339#gid=87724339",
+          "icon": "📝",
+          "description": ""
+        },
+        {
+          "id": 15,
+          "name": "Sugerencias",
+          "url": "https://docs.google.com/spreadsheets/d/1oBLcvCUktSStEX6ToXwuWGw95DHzvi9ZmotEwA2wRII/edit?gid=0#gid=0",
+          "icon": "📝",
+          "description": ""
+        },
+        {
+          "id": 17,
+          "name": "Portal Informativo",
+          "url": "https://sites.google.com/d/1vC9tFE0uOkCYYvdk_ow-ORDtZDKC-tNR/p/1Y684FxP7HPXkuv1XhWuwxvHzqgcVvEJm/edit",
+          "icon": "🌐",
+          "description": ""
+        },
+        {
+          "id": 18,
+          "name": "Pendiente Inicio",
+          "url": "https://docs.google.com/spreadsheets/d/1GrsrmCA2OqBmNR1UhVrGuIo5aSTnKZbEwqopamskcrw/edit?gid=1063187708#gid=1063187708",
+          "icon": "📝",
+          "description": ""
+        }
+      ]
+    }
+  ]
+}
